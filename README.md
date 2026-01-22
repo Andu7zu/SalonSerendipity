@@ -25,8 +25,7 @@ A modern, stylish business website for Salon Serendipity, a professional nail sa
 - **Name**: Salon Serendipity
 - **Category**: Nail Salon
 - **Rating**: 4.8/5 based on 20 Google reviews
-- **Address**: Bulevardul Șegesvárului, Dumbrăvița, Romania
-- **Google Plus Code**: R647+QQ Dumbrăvița
+- **Address**: Strada Bucuresti, Dumbrăvița, Romania
 - **Phone**: +40 723 144 117
 - **Hours**: Opens at 9:00 AM
 
