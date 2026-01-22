@@ -1065,6 +1065,58 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: 1rem;
 }
 
+.map-container iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    display: block;
+}
+
+.map-link-container {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.map-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.map-link-btn span {
+    font-size: 1.2rem;
+}
+
+.map-plus-code {
+    font-size: 0.9rem;
+    color: var(--text-lighter);
+    margin-top: 0.5rem;
+}
+
+.map-note-instruction {
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.map-note-instruction a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.map-note-instruction a:hover {
+    text-decoration: underline;
+}
+
+/* Legacy placeholder styles (kept for backward compatibility) */
 .map-placeholder {
     background: linear-gradient(135deg, var(--primary-light) 0%, var(--secondary-color) 100%);
     border-radius: 15px;
