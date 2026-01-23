@@ -54,58 +54,52 @@
                 <h2 class="gallery-section-title">💅 Nail Designs</h2>
                 <p class="gallery-section-subtitle">Beautiful nail art created by our talented technicians</p>
                 <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 1</p>
+                    <div class="gallery-item" data-image-index="0">
+                        <img src="Pictures/nail design 1.jpg" alt="Classic French Manicure" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Classic French Manicure</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 2</p>
+                    <div class="gallery-item" data-image-index="1">
+                        <img src="Pictures/nail design 2.jpg" alt="Gel Manicure - Pastel Colors" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Gel Manicure - Pastel Colors</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 3</p>
+                    <div class="gallery-item" data-image-index="2">
+                        <img src="Pictures/nail design 3.jpg" alt="Nail Art - Floral Design" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Nail Art - Floral Design</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 4</p>
+                    <div class="gallery-item" data-image-index="3">
+                        <img src="Pictures/nail design 4.jpg" alt="Ombré Gradient Nails" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Ombré Gradient Nails</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 5</p>
+                    <div class="gallery-item" data-image-index="4">
+                        <img src="Pictures/nail design 5.jpg" alt="3D Nail Art with Gems" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>3D Nail Art with Gems</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 6</p>
+                    <div class="gallery-item" data-image-index="5">
+                        <img src="Pictures/nail design 6.jpg" alt="Bold Geometric Patterns" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Bold Geometric Patterns</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 7</p>
+                    <div class="gallery-item" data-image-index="6">
+                        <img src="Pictures/nail design 7.jpg" alt="Elegant Wedding Nails" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Elegant Wedding Nails</span>
                         </div>
                     </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 8</p>
+                    <div class="gallery-item" data-image-index="7">
+                        <img src="Pictures/nail design 8.jpg" alt="Trendy Abstract Design" class="gallery-image">
+                        <div class="gallery-overlay">
                             <span>Trendy Abstract Design</span>
-                        </div>
-                    </div>
-                    <div class="gallery-item">
-                        <div class="gallery-placeholder">
-                            <p>Nail Design Photo 9</p>
-                            <span>Classic Red Manicure</span>
                         </div>
                     </div>
                 </div>
@@ -143,10 +137,6 @@
                 </div>
             </div>
 
-            <!-- Gallery Note -->
-            <div class="gallery-note">
-                <p><strong>Note:</strong> This gallery contains placeholder sections for photos. Real images of nail designs and salon interior will be added here. Want to see more? Visit us in person or follow us on social media for the latest updates!</p>
-            </div>
         </div>
     </section>
 
@@ -205,6 +195,17 @@
             </div>
         </div>
     </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-arrow lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-arrow lightbox-next" aria-label="Next image">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-image" id="lightbox-image">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
